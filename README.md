@@ -2,7 +2,7 @@
 
 Lightweight, dependency-free evaluation harness and decision framework for testing **local/on-premise open-weight LLMs** against cloud models on real enterprise documents before buying GPUs or committing to production.
 
-Maintained by **[EMPV](https://empv.it/en/local-ai-for-businesses/)** (Bergamo, Italy).
+Maintained by **[EMPV](https://empv.it/en/on-premise-ai-business/)** (Bergamo, Italy).
 
 ---
 
@@ -98,5 +98,5 @@ For `abstention` tasks, pass `"expected_abstain": true` and verify the model set
 ## Further reading
 
 - **Italiano:** [AI locale per aziende](https://empv.it/it/intelligenza-artificiale-locale-aziende/) · [Come valutare un LLM locale prima della produzione](https://empv.it/it/research-notes/valutare-llm-locale-prima-produzione/) · [AI on-premise vs cloud: quando conviene](https://empv.it/it/research-notes/ai-on-premise-vs-cloud-quando-conviene/)
-- **English:** [Local AI for businesses](https://empv.it/en/local-ai-for-businesses/) · [Evaluating local LLMs before production](https://empv.it/en/research-notes/evaluating-local-llms-before-production/) · [On-premise vs cloud AI: when it makes sense](https://empv.it/en/research-notes/ai-on-premise-vs-cloud-when-it-makes-sense/)
+- **English:** [Local AI for businesses](https://empv.it/en/on-premise-ai-business/) · [Evaluating local LLMs before production](https://empv.it/en/research-notes/evaluating-local-llms-before-production/) · [On-premise vs cloud AI: when it makes sense](https://empv.it/en/research-notes/ai-on-premise-vs-cloud-when-it-makes-sense/)
 - **AI Lab:** [Local AI Capability Lab](https://empv.it/en/lab/local-ai/)

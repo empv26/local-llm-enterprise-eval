@@ -44,6 +44,6 @@ Set hard thresholds *before* looking at model outputs so nobody rationalises a w
 ## References
 
 - [AI locale per aziende — EMPV (IT)](https://empv.it/it/intelligenza-artificiale-locale-aziende/)
-- [Local AI for businesses — EMPV (EN)](https://empv.it/en/local-ai-for-businesses/)
+- [Local AI for businesses — EMPV (EN)](https://empv.it/en/on-premise-ai-business/)
 - [AI on-premise vs cloud: quando conviene (IT)](https://empv.it/it/research-notes/ai-on-premise-vs-cloud-quando-conviene/)
 - [Evaluating local LLMs before production (EN)](https://empv.it/en/research-notes/evaluating-local-llms-before-production/)
